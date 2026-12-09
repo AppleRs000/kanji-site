@@ -15,11 +15,6 @@
     <h1>かきじゅん・なぞりがき</h1>
   </header>
 
-  <section class="stroke-off-msg">
-    <p>書き順の機能は、いまオフです。外部の書き順データを読みこむ機能なので、使うときだけオンにします。</p>
-    <button type="button" id="strokeOnBtn" class="primary">書き順の機能をオンにする</button>
-  </section>
-
   <section class="trace-pick">
     <label for="gradeSelect" class="pick-label">がくねん</label>
     <select id="gradeSelect" class="grade-select" aria-label="学年を選択"></select>
@@ -73,7 +68,6 @@
 <script src="data-grade6.js"></script>
 <script src="features.js"></script>
 <script src="trace.js"></script>
-<script>document.getElementById("strokeOnBtn").addEventListener("click",function(){KFeat.setStroke(true);location.reload();});</script>
 <script>
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
   window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });

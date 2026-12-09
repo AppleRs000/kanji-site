@@ -251,11 +251,5 @@ button {
 .credit a { color:inherit; }
 
 /* 書き順の機能のオン・オフ */
-.stroke-off .stroke-feature { display:none !important; }
-.stroke-on .stroke-off-msg { display:none; }
-.stroke-off #traceApp > :not(.trace-header):not(.stroke-off-msg) { display:none !important; }
-.stroke-off .weak-chip a { pointer-events:none; }
-.stroke-off-msg { text-align:center; padding:20px 12px; }
-.feature-option { margin-top:18px; font-size:14px; color:#6b5b3e; }
 
 .no-saveall .saveall-feature { display:none !important; }
